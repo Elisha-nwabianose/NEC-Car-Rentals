@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>NeC Cars | Admin Dashboard</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    .admin-header {
+      background-color: #000;
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+    }
+    footer {
+      background: #f8f9fa;
+      padding: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <div class="admin-header">
+    <h1>NeC Cars Admin Dashboard</h1>
+    <p>Manage all user bookings</p>
+  </div>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-light px-4">
+    <a class="navbar-brand" href="index.html">🏠 Home</a>
+    <div class="collapse navbar-collapse">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item">
+          <a class="btn btn-outline-dark" href="#contact">Contact Us</a>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Booking Table -->
+  <div class="container mt-5" id="bookings">
+    <h3 class="mb-4">All Bookings</h3>
+    <div class="table-responsive">
+      <table class="table table-bordered table-hover">
+        <thead class="table-dark">
+          <tr>
+            <th>User</th>
+            <th>Car</th>
+            <th>Date</th>
+            <th>Duration</th>
+            <th>Price</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody id="adminBookingTable">
+          <!-- Filled by admin.js -->
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- Contact Us Section -->
+  <footer id="contact" class="mt-5">
+    <div class="container">
+      <h4>Contact Us</h4>
+      <p>Email: <a href="mailto:support@neccars.com">support@neccars.com</a></p>
+      <p>Phone: +234-813-436-1417</p>
+      <p>Location: Ikoyi, Lagos, Nigeria</p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="admin.js"></script>
+</body>
+</html>
